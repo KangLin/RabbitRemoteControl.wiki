@@ -6,15 +6,15 @@
 
 - 使用菜单栏
 
-  ![菜单栏上的开始菜单](image/start-menu-empty.png)
+  ![菜单栏上的开始菜单](images/start-menu-empty.png)
 
 - 使用工具栏
 
-  ![工具栏上的开始按钮](image/start-toolbar-empty.png)
+  ![工具栏上的开始按钮](images/start-toolbar-empty.png)
 
 - 设置操作对话框
 
-  ![设置操作对话框](image/start-setting.png)
+  ![设置操作对话框](images/start-setting.png)
 
 ## 打开最近的操作
 
@@ -23,15 +23,15 @@
 
 - 使用菜单栏
 
-![菜单上的最近操作列表](image/recent-menu.png)
+![菜单上的最近操作列表](images/recent-menu.png)
 
 - 使用工具栏
 
-![工具栏上的最近操作列表](image/recent-toolbar.png)
+![工具栏上的最近操作列表](images/recent-toolbar.png)
 
 - 使用停泊栏
 
-![停泊栏上的最近操作列表](image/recent-dock.png)
+![停泊栏上的最近操作列表](images/recent-dock.png)
 
 ## 当前操作的“菜单”
 
@@ -42,20 +42,20 @@
 - 菜单栏
   - freerdp
 
-    ![菜单栏上的当前操作菜单](image/operate-freerdp-menu.png)
+    ![菜单栏上的当前操作菜单](images/operate-freerdp-menu.png)
 
   - ssh
 
-    ![SSH](image/operate-ssh-menu.png)
+    ![SSH](images/operate-ssh-menu.png)
 
 - 工具栏
   - freerdp
 
-    ![工具栏上的当前操作菜单](image/operate-freerdp-toolbar.png)
+    ![工具栏上的当前操作菜单](images/operate-freerdp-toolbar.png)
 
   - ssh
 
-    ![SSH](image/operate-ssh-toolbar.png)
+    ![SSH](images/operate-ssh-toolbar.png)
 
 ## 活动的操作列表
 
@@ -64,12 +64,12 @@
 
 - 菜单栏
 
-![菜单栏上的活动菜单](image/active-menu.png)
+![菜单栏上的活动菜单](images/active-menu.png)
 
 - 工具栏
 
-![工具栏上的活动菜单](image/active-toolbar.png)
+![工具栏上的活动菜单](images/active-toolbar.png)
 
 - 使用停泊栏
 
-![停泊栏上的活动的列表](image/active-dock.png)
+![停泊栏上的活动的列表](images/active-dock.png)

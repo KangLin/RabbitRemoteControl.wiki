@@ -7,15 +7,15 @@ Once you've completed your settings, you can open the operate.
 
 - Using the Menu Bar
 
-![Start Menu on the Menu Bar](image/start-menu-empty.png)
+![Start Menu on the Menu Bar](images/start-menu-empty.png)
 
 - Using the Toolbar
 
-![Start Button on the Toolbar](image/start-toolbar-empty.png)
+![Start Button on the Toolbar](images/start-toolbar-empty.png)
 
 - Setting an Operate Dialog Box
 
-![Setting an Operate Dialog Box](image/start-setting.png)
+![Setting an Operate Dialog Box](images/start-setting.png)
 
 ## Opening Recent Operate
 
@@ -24,15 +24,15 @@ or the "Recent List" on the dock bar. Use saved settings to quickly open operate
 
 - Using the Menu Bar
 
-![Recent Operate List on the Menu](image/recent-menu.png)
+![Recent Operate List on the Menu](images/recent-menu.png)
 
 - Using the Toolbar
 
-![Recent Operate List on the Toolbar](image/recent-toolbar.png)
+![Recent Operate List on the Toolbar](images/recent-toolbar.png)
 
 - Using the Dock
 
-![Recent Operate List on the Dock](image/recent-dock.png)
+![Recent Operate List on the Dock](images/recent-dock.png)
 
 ## Current operate's "Menu"
 
@@ -44,20 +44,20 @@ When switching between operations, this menu automatically switches to the curre
 - Menu Bar
 - Freerdp
 
-![Current Operation Menu on Menu Bar](image/operate-freerdp-menu.png)
+![Current Operation Menu on Menu Bar](images/operate-freerdp-menu.png)
 
 - SSH
 
-![SSH](image/operate-ssh-menu.png)
+![SSH](images/operate-ssh-menu.png)
 
 - Toolbar
 - Freerdp
 
-![Current Operation Menu on Toolbar](image/operate-freerdp-toolbar.png)
+![Current Operation Menu on Toolbar](images/operate-freerdp-toolbar.png)
 
 - SSH
 
-![SSH](image/operate-ssh-toolbar.png)
+![SSH](images/operate-ssh-toolbar.png)
 
 ## Active Operation List
 
@@ -67,12 +67,12 @@ You can use this to easily switch to the desired operation.
 
 - Menu Bar
 
-![Active Menu on the Menu Bar](image/active-menu.png)
+![Active Menu on the Menu Bar](images/active-menu.png)
 
 - Toolbar
 
-![Active Menu on the Toolbar](image/active-toolbar.png)
+![Active Menu on the Toolbar](images/active-toolbar.png)
 
 - Using the Dock
 
-![Active List on the Dock](image/active-dock.png)
+![Active List on the Dock](images/active-dock.png)
