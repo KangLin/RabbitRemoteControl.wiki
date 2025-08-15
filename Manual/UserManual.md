@@ -75,4 +75,4 @@ You can use this to easily switch to the desired operation.
 
 - Using the Dock
 
-![Active List on the Dock](images/active-dock.png)
+![Active List on the Dock](https://github.com/user-attachments/assets/6f56cc1d-e12a-44c2-9be5-fab8e08faa96)
