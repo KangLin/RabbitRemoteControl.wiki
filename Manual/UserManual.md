@@ -7,15 +7,16 @@ Once you've completed your settings, you can open the operate.
 
 - Using the Menu Bar
 
-![Start Menu on the Menu Bar](images/start-menu-empty.png)
+<img width="1366" height="768" alt="start-menu-empty" src="https://github.com/user-attachments/assets/2fbcf7c6-9e51-4833-8808-a99348a0486e" />
 
 - Using the Toolbar
 
-![Start Button on the Toolbar](images/start-toolbar-empty.png)
+<img width="1366" height="768" alt="start-toolbar-empty" src="https://github.com/user-attachments/assets/a7afd861-07f7-4cf0-9c17-41d17ae5ef17" />
+
 
 - Setting an Operate Dialog Box
 
-![Setting an Operate Dialog Box](images/start-setting.png)
+<img width="1366" height="768" alt="start-setting" src="https://github.com/user-attachments/assets/9850c97c-8669-4f2b-a305-7a30b06c56a8" />
 
 ## Opening Recent Operate
 
@@ -24,15 +25,15 @@ or the "Recent List" on the dock bar. Use saved settings to quickly open operate
 
 - Using the Menu Bar
 
-![Recent Operate List on the Menu](images/recent-menu.png)
+<img width="1366" height="768" alt="recent-menu" src="https://github.com/user-attachments/assets/7325e2d8-7937-4e55-bb45-da03168587cf" />
 
 - Using the Toolbar
 
-![Recent Operate List on the Toolbar](images/recent-toolbar.png)
+<img width="1366" height="768" alt="recent-toolbar" src="https://github.com/user-attachments/assets/3ef2fdfc-30ba-472d-b2f8-0e68aa563de2" />
 
 - Using the Dock
 
-![Recent Operate List on the Dock](images/recent-dock.png)
+<img width="1366" height="768" alt="recent-dock" src="https://github.com/user-attachments/assets/772cf691-11a1-4b90-b796-ad253b3df955" />
 
 ## Current operate's "Menu"
 
@@ -44,20 +45,20 @@ When switching between operations, this menu automatically switches to the curre
 - Menu Bar
 - Freerdp
 
-![Current Operation Menu on Menu Bar](images/operate-freerdp-menu.png)
+<img width="1366" height="768" alt="operate-freerdp-menu" src="https://github.com/user-attachments/assets/49f69078-394e-4a74-b87a-5dfc9253b4cb" />
 
 - SSH
 
-![SSH](images/operate-ssh-menu.png)
+<img width="1366" height="768" alt="operate-ssh-menu" src="https://github.com/user-attachments/assets/62a4b7f4-580c-4d61-bbcf-a3b1ca82d222" />
 
 - Toolbar
 - Freerdp
 
-![Current Operation Menu on Toolbar](images/operate-freerdp-toolbar.png)
+<img width="1366" height="768" alt="operate-freerdp-toolbar" src="https://github.com/user-attachments/assets/b243e312-78c1-4588-9e7c-67ac0da60418" />
 
 - SSH
 
-![SSH](images/operate-ssh-toolbar.png)
+<img width="1366" height="768" alt="operate-ssh-toolbar" src="https://github.com/user-attachments/assets/86d107c7-bbc8-4047-98fb-311b11bd884f" />
 
 ## Active Operation List
 
@@ -67,12 +68,13 @@ You can use this to easily switch to the desired operation.
 
 - Menu Bar
 
-![Active Menu on the Menu Bar](images/active-menu.png)
+<img width="1366" height="768" alt="active-menu" src="https://github.com/user-attachments/assets/1eee48ae-3976-4a03-ac32-d2fdb8aed1e0" />
+
 
 - Toolbar
 
-![Active Menu on the Toolbar](images/active-toolbar.png)
+<img width="1366" height="768" alt="active-toolbar" src="https://github.com/user-attachments/assets/5ff3b332-3b17-4b1e-b68a-ded90e6b65f4" />
 
 - Using the Dock
 
-![Active List on the Dock](https://github.com/user-attachments/assets/6f56cc1d-e12a-44c2-9be5-fab8e08faa96)
+<img width="1366" height="768" alt="active-dock" src="https://github.com/user-attachments/assets/98a76e14-9f3b-4e3c-b0c3-57ba5af5a123" />
