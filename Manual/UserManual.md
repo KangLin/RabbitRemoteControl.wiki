@@ -43,20 +43,20 @@ This "Menu" allows you to control the current operate.
 When switching between operations, this menu automatically switches to the current operation's menu.
 
 - Menu bar
-- FreeRDP
+  - FreeRDP
 
 <img width="1366" height="768" alt="operate-freerdp-menu" src="https://github.com/user-attachments/assets/49f69078-394e-4a74-b87a-5dfc9253b4cb" />
 
-- SSH
+  - SSH
 
 <img width="1366" height="768" alt="operate-ssh-menu" src="https://github.com/user-attachments/assets/62a4b7f4-580c-4d61-bbcf-a3b1ca82d222" />
 
 - Toolbar
-- FreeRDP
+  - FreeRDP
 
 <img width="1366" height="768" alt="operate-freerdp-toolbar" src="https://github.com/user-attachments/assets/b243e312-78c1-4588-9e7c-67ac0da60418" />
 
-- SSH
+  - SSH
 
 <img width="1366" height="768" alt="operate-ssh-toolbar" src="https://github.com/user-attachments/assets/86d107c7-bbc8-4047-98fb-311b11bd884f" />
 
