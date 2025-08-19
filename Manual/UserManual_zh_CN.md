@@ -6,15 +6,17 @@
 
 - 使用菜单栏
 
-  ![菜单栏上的开始菜单](images/start-menu-empty.png)
+<img width="1366" height="768" alt="start-menu-empty" src="https://github.com/user-attachments/assets/2fbcf7c6-9e51-4833-8808-a99348a0486e" />
 
 - 使用工具栏
+<img width="1366" height="768" alt="start-toolbar-empty" src="https://github.com/user-attachments/assets/a7afd861-07f7-4cf0-9c17-41d17ae5ef17" />
 
-  ![工具栏上的开始按钮](images/start-toolbar-empty.png)
 
 - 设置操作对话框
 
-  ![设置操作对话框](images/start-setting.png)
+
+<img width="1366" height="768" alt="start-setting" src="https://github.com/user-attachments/assets/9850c97c-8669-4f2b-a305-7a30b06c56a8" />
+
 
 ## 打开最近的操作
 
@@ -22,16 +24,16 @@
 打开曾经打开过的操作。使用已经保存的设置，可以快速打开操作。
 
 - 使用菜单栏
+<img width="1366" height="768" alt="recent-menu" src="https://github.com/user-attachments/assets/7325e2d8-7937-4e55-bb45-da03168587cf" />
 
-![菜单上的最近操作列表](images/recent-menu.png)
 
 - 使用工具栏
+<img width="1366" height="768" alt="recent-toolbar" src="https://github.com/user-attachments/assets/3ef2fdfc-30ba-472d-b2f8-0e68aa563de2" />
 
-![工具栏上的最近操作列表](images/recent-toolbar.png)
 
 - 使用停泊栏
+<img width="1366" height="768" alt="recent-dock" src="https://github.com/user-attachments/assets/772cf691-11a1-4b90-b796-ad253b3df955" />
 
-![停泊栏上的最近操作列表](images/recent-dock.png)
 
 ## 当前操作的“菜单”
 
@@ -42,20 +44,23 @@
 - 菜单栏
   - freerdp
 
-    ![菜单栏上的当前操作菜单](images/operate-freerdp-menu.png)
+<img width="1366" height="768" alt="operate-freerdp-menu" src="https://github.com/user-attachments/assets/49f69078-394e-4a74-b87a-5dfc9253b4cb" />
 
   - ssh
+<img width="1366" height="768" alt="operate-ssh-menu" src="https://github.com/user-attachments/assets/62a4b7f4-580c-4d61-bbcf-a3b1ca82d222" />
 
-    ![SSH](images/operate-ssh-menu.png)
 
 - 工具栏
   - freerdp
 
-    ![工具栏上的当前操作菜单](images/operate-freerdp-toolbar.png)
+
+<img width="1366" height="768" alt="operate-freerdp-toolbar" src="https://github.com/user-attachments/assets/b243e312-78c1-4588-9e7c-67ac0da60418" />
 
   - ssh
 
-    ![SSH](images/operate-ssh-toolbar.png)
+
+<img width="1366" height="768" alt="operate-ssh-toolbar" src="https://github.com/user-attachments/assets/86d107c7-bbc8-4047-98fb-311b11bd884f" />
+
 
 ## 活动的操作列表
 
@@ -63,13 +68,16 @@
 你可以使用它方便的切换到你想要的操作。
 
 - 菜单栏
+<img width="1366" height="768" alt="active-menu" src="https://github.com/user-attachments/assets/1eee48ae-3976-4a03-ac32-d2fdb8aed1e0" />
 
-![菜单栏上的活动菜单](images/active-menu.png)
 
 - 工具栏
 
-![工具栏上的活动菜单](images/active-toolbar.png)
+<img width="1366" height="768" alt="active-toolbar" src="https://github.com/user-attachments/assets/5ff3b332-3b17-4b1e-b68a-ded90e6b65f4" />
+
 
 - 使用停泊栏
 
-![停泊栏上的活动的列表](images/active-dock.png)
+
+<img width="1366" height="768" alt="active-dock" src="https://github.com/user-attachments/assets/98a76e14-9f3b-4e3c-b0c3-57ba5af5a123" />
+
