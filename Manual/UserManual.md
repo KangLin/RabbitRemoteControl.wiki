@@ -1,5 +1,7 @@
 # User Manual
 
+https://github.com/user-attachments/assets/11951698-762a-4771-b4c7-c669788bdc25
+
 ## Starting a new operate
 
 Use "Menu Bar → Operate → Start" or "Toolbar → Start" to open the operate settings dialog.
