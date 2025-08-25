@@ -1,4 +1,4 @@
-- White icon for Windows (Dark Mode)
+- White icon for Windows (Dark Mode) and macOS tray
 
   Please modify icon theme in `Menu->Tools->Style`
 
