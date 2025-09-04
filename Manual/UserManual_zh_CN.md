@@ -11,12 +11,11 @@ https://github.com/user-attachments/assets/9ebdc7e6-ed7a-4813-afcf-7a04cd6f889b
 
 - 使用菜单栏
 
-  <img width="906" height="604" alt="image" src="https://github.com/user-attachments/assets/0447cb5a-02ba-4714-a0be-45173792dc40" />
+  <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/25c795c0-852a-4e30-a321-61cd54631312" />
 
 - 使用工具栏
   
-  
-  <img width="906" height="604" alt="image" src="https://github.com/user-attachments/assets/e672f2f1-d060-4827-9ad9-ae5ba8c9ad09" />
+  <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/04fb9547-c206-46ed-8dc4-a302fd06b4c2" />
 
 - 设置操作对话框
 
