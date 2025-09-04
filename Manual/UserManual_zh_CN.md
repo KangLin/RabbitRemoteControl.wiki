@@ -11,7 +11,7 @@ https://github.com/user-attachments/assets/9ebdc7e6-ed7a-4813-afcf-7a04cd6f889b
 
 - 使用菜单栏
 
-  <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/25c795c0-852a-4e30-a321-61cd54631312" />
+  <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/b57fa4ae-224e-4345-bbad-17315b5c9a95" />
 
 - 使用工具栏
   
@@ -19,7 +19,7 @@ https://github.com/user-attachments/assets/9ebdc7e6-ed7a-4813-afcf-7a04cd6f889b
 
 - 设置操作对话框
 
-  <img width="560" height="712" alt="image" src="https://github.com/user-attachments/assets/c28057fc-f49a-4357-b49e-be0ea25b35dd" />
+  <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/2fbdc914-fd08-4829-9c1a-3ef40fde082b" />
 
 ## 打开最近的操作
 
@@ -28,7 +28,7 @@ https://github.com/user-attachments/assets/9ebdc7e6-ed7a-4813-afcf-7a04cd6f889b
 
 - 使用菜单栏
 
-  <img width="1332" height="736" alt="image" src="https://github.com/user-attachments/assets/27a1353c-52a4-48d1-a0cc-f7ce84bd67fe" />
+  <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/ac9045ca-c305-4899-b884-581686fb96a9" />
 
 - 使用工具栏
 
@@ -36,7 +36,7 @@ https://github.com/user-attachments/assets/9ebdc7e6-ed7a-4813-afcf-7a04cd6f889b
 
 - 使用停泊栏
 
-  <img width="1332" height="736" alt="image" src="https://github.com/user-attachments/assets/20bf9606-3543-480e-ba38-b78385e53eff" />
+  <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/e0816bd6-3ce9-4f93-bb12-83ed5b11794e" />
 
 
 ## 当前操作的“菜单”
@@ -48,20 +48,20 @@ https://github.com/user-attachments/assets/9ebdc7e6-ed7a-4813-afcf-7a04cd6f889b
 - 菜单栏
   - freerdp
 
-    <img width="1332" height="736" alt="image" src="https://github.com/user-attachments/assets/56b4de23-14b8-483c-a964-2d9e0ba322b3" />
+    <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/c51020ed-7322-4754-86e5-837ddd6426e4" />
 
   - ssh
     
-    <img width="1332" height="736" alt="image" src="https://github.com/user-attachments/assets/1899aa88-bf6d-4782-bde2-f51b63439bd0" />
+    <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/572fed75-d09d-4be5-8758-d2b936169a65" />
 
 - 工具栏
   - freerdp
 
-    <img width="1332" height="736" alt="image" src="https://github.com/user-attachments/assets/fc0a75a8-a9b3-4014-ae2a-db6896522197" />
+    <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/f5c2f5f2-c500-40a0-881e-271688cd928c" />
 
   - ssh
 
-    <img width="1332" height="736" alt="image" src="https://github.com/user-attachments/assets/7bd54ca3-fcaf-4bd9-af74-eb47cfecd1fd" />
+    <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/c1dd4b31-8566-47cb-a57a-dd50e560bd6a" />
 
 
 ## 活动的操作列表
@@ -71,14 +71,13 @@ https://github.com/user-attachments/assets/9ebdc7e6-ed7a-4813-afcf-7a04cd6f889b
 
 - 菜单栏
 
-  <img width="1332" height="736" alt="image" src="https://github.com/user-attachments/assets/2a328a6f-2fe1-485c-a817-118f6a667b17" />
-
+  <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/3a5cbc13-e73c-4625-8b5e-31a83628bf2f" />
 
 - 工具栏
 
-  <img width="1332" height="736" alt="image" src="https://github.com/user-attachments/assets/c7c47d8f-c06d-4341-aa34-2674b5008ba3" />
+  <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/c5e5b006-2cf4-446e-a6d9-2980a02e5fdb" />
 
 - 使用停泊栏
 
-  <img width="1332" height="736" alt="image" src="https://github.com/user-attachments/assets/61d8b5d1-4c81-422d-af49-b4de52a7d30e" />
+  <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/82cca14a-ed45-4f63-8b26-a3b8a91821db" />
 
