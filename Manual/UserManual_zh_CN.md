@@ -84,7 +84,78 @@ https://github.com/user-attachments/assets/9ebdc7e6-ed7a-4813-afcf-7a04cd6f889b
 
 ## 配置数据库
 
-### 在 windows 下使用 ODBC 访问 MySql 数据库
+### 配置 MySQL
+### 在 windows 下使用 ODBC 访问 MySQL 数据库
+
+- 检查 MySQL 用户权限
+
+登录MySQL服务器（在服务器上执行）：
+
+```
+-- 查看现有用户和权限
+SELECT user, host FROM mysql.user;
+
+-- 查看特定用户的权限
+SHOW GRANTS FOR '用户名'@'192.168.137.1';
+```
+
+- 创建或修改用户权限
+
+```
+-- 方法1：为特定IP创建用户并授权
+CREATE USER '用户名'@'192.168.137.1' IDENTIFIED BY '密码';
+GRANT ALL PRIVILEGES ON *.* TO '用户名'@'192.168.137.1';
+
+-- 方法2：允许整个网段
+CREATE USER '用户名'@'192.168.137.%' IDENTIFIED BY '密码';
+GRANT ALL PRIVILEGES ON *.* TO '用户名'@'192.168.137.%';
+
+-- 方法3：允许所有IP（不推荐生产环境）
+CREATE USER '用户名'@'%' IDENTIFIED BY '密码';
+GRANT ALL PRIVILEGES ON *.* TO '用户名'@'%';
+
+-- 刷新权限
+FLUSH PRIVILEGES;
+```
+
+- 修改 MySQL 绑定地址
+
+编辑MySQL配置文件（通常为/etc/mysql/mysql.conf.d/mysqld.cnf或/etc/my.cnf）：
+
+```
+[mysqld]
+# 允许所有IP连接
+bind-address = 0.0.0.0
+
+# 或指定多个IP
+# bind-address = 127.0.0.1,192.168.137.1
+```
+
+重启MySQL服务：
+
+```
+# Ubuntu/Debian
+sudo systemctl restart mysql
+
+# CentOS/RHEL
+sudo systemctl restart mysqld
+```
+
+-  配置防火墙设置
+
+确保防火墙允许MySQL端口（默认3306）：
+
+```
+# 查看防火墙状态
+sudo ufw status  # Ubuntu
+sudo firewall-cmd --list-all  # CentOS
+
+# 开放端口
+sudo ufw allow 3306/tcp
+# 或
+sudo firewall-cmd --permanent --add-port=3306/tcp
+sudo firewall-cmd --reload
+```
 
 #### 配置 ODBC
 
