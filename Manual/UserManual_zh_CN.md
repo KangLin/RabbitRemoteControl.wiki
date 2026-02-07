@@ -81,3 +81,14 @@ https://github.com/user-attachments/assets/9ebdc7e6-ed7a-4813-afcf-7a04cd6f889b
 
   <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/82cca14a-ed45-4f63-8b26-a3b8a91821db" />
 
+
+## 配置数据库
+
+### 在 windows 下使用 ODBC 访问 MySql 数据库
+
+#### 配置 ODBC
+
+- 下载 MySql  Connector/ODBC 驱动： https://dev.mysql.com/downloads/connector/odbc/
+- 下载后安装
+- 打开 “控制面板→系统和安全→管理工具→ODBC 数据源(64 位)”
+  - 在“系统 DSN”标签下，添加一个新的数据源，选择 MySQL ODBC 驱动程序，并填写以下信息： 数据源名称服务器地址数据库名称用户名和密码 
