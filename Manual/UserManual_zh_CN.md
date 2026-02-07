@@ -85,7 +85,6 @@ https://github.com/user-attachments/assets/9ebdc7e6-ed7a-4813-afcf-7a04cd6f889b
 ## 配置数据库
 
 ### 配置 MySQL
-### 在 windows 下使用 ODBC 访问 MySQL 数据库
 
 - 检查 MySQL 用户权限
 
@@ -157,6 +156,7 @@ sudo firewall-cmd --permanent --add-port=3306/tcp
 sudo firewall-cmd --reload
 ```
 
+### 在 windows 下使用 ODBC 访问 MySQL 数据库
 #### 配置 ODBC
 
 - 下载 MySql  Connector/ODBC 驱动： https://dev.mysql.com/downloads/connector/odbc/
