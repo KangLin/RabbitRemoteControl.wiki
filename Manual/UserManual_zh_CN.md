@@ -86,9 +86,11 @@ https://github.com/user-attachments/assets/9ebdc7e6-ed7a-4813-afcf-7a04cd6f889b
 
 ### 配置 MySQL
 
+以下命令都在服务器上执行。
+
 - 检查 MySQL 用户权限
 
-登录MySQL服务器（在服务器上执行）：
+登录MySQL服务器：
 
 ```
 -- 查看现有用户和权限
@@ -161,5 +163,5 @@ sudo firewall-cmd --reload
 
 - 下载 MySql  Connector/ODBC 驱动： https://dev.mysql.com/downloads/connector/odbc/
 - 下载后安装
-- 打开 “控制面板→系统和安全→管理工具→ODBC 数据源(64 位)”
+- 打开 “控制面板→系统和安全→管理工具→ODBC 数据源(64 位)”。注意：如果你的程序是32位的，就选择　“ODBC　数据源(32　位）”
   - 在“系统 DSN”标签下，添加一个新的数据源，选择 MySQL ODBC 驱动程序，并填写以下信息： 数据源名称服务器地址数据库名称用户名和密码 
