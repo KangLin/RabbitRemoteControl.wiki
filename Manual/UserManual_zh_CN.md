@@ -168,4 +168,9 @@ sudo firewall-cmd --reload
 - 下载 MySql  Connector/ODBC 驱动： https://dev.mysql.com/downloads/connector/odbc/
 - 下载后安装
 - 打开 “控制面板→系统和安全→管理工具→ODBC 数据源(64 位)”。注意：如果你的程序是32位的，就选择　“ODBC　数据源(32　位）”
-  - 在“系统 DSN”标签下，添加一个新的数据源，选择 MySQL ODBC 驱动程序，并填写以下信息： 数据源名称服务器地址数据库名称用户名和密码 
+  - 在“用户 DSN”或“系统 DSN”标签下，添加一个新的数据源，选择 MySQL ODBC 驱动程序，并填写以下信息：
+    - 数据源名称（必填）。它与程序设置中的数据库名相同。默认为：remote_control。详见：https://github.com/KangLin/RabbitRemoteControl/blob/48d6d1f3efaed444204cae04322a38e963c66047/Src/Database.cpp#L125
+    - 服务器地址
+    - 用户名
+    - 密码 
+    - 数据库名称(可选）。如果填，请先用 [mysql.sql](https://github.com/KangLin/RabbitRemoteControl/blob/master/App/Client/Resource/Database/mysql.sql) 建立好数据库。如果不填，程序会自动建立数据库。
