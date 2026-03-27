@@ -81,25 +81,25 @@ You can use this to easily switch to the desired operation.
 
   <img width="1366" height="768" alt="active-dock" src="https://github.com/user-attachments/assets/98a76e14-9f3b-4e3c-b0c3-57ba5af5a123" />
 
-## Sharing 'Operation Parameters'
+## Sharing "Operation Parameters"
 
-- The purpose of sharing 'operation parameters' is:
-  - Team collaboration. The team can access the same target using the same 'operation parameters'.
-  - Accessing the same target using the same 'operation parameters' on different *devices*.
-  - Accessing the same target using the same 'operation parameters' in different *geographical locations*.
-  - Accessing the same target using the same 'operation parameters' across different *networks*.
+- The purpose of sharing "operation parameters" is:
+  - Team collaboration. The team can access the same target using the same "operation parameters".
+  - Accessing the same target using the same "operation parameters" on different *devices*.
+  - Accessing the same target using the same "operation parameters" in different *geographical locations*.
+  - Accessing the same target using the same "operation parameters" across different *networks*.
 
 - Operation: Open "Settings → Database" and then "Save operation to:"
 
 <img width="600" height="504" alt="image" src="https://github.com/user-attachments/assets/afa47fe0-c3c9-40d3-9c7c-190340e09ab9" />
 
   - Sharing via files
-    - 'Operation parameters' are saved as files with the extension ".rrc" in "My Documents/Rabbit/RabbitRemoteControl/share/". Users can share the ".rrc" files to share 'operation parameters'.
-
+    - "Operation parameters" are saved as files with the extension ".rrc" in "My Documents/Rabbit/RabbitRemoteControl/share/". Users can share the ".rrc" files to share "operation parameters".
+    - Open ".rrc" file from "Menu → Operate → Open rabbit remote control file":
 <img width="502" height="467" alt="image" src="https://github.com/user-attachments/assets/9429b13d-2213-4607-8582-e9a92b1276fd" />
 
   - Sharing via database
-    - Users only need to use the same database to share 'operation parameters'.
+    - Users only need to use the same database to share "operation parameters".
 
 <img width="590" height="526" alt="image" src="https://github.com/user-attachments/assets/f329d948-611f-464a-8803-a060116ec0b1" />
 
@@ -113,7 +113,7 @@ You can use this to easily switch to the desired operation.
   - Low
 
 ### Password Security
-The security level of passwords is 'High'.
+The security level of passwords is "High".
 
 Passwords are encrypted before being saved to files or databases.
 
@@ -121,22 +121,22 @@ Passwords are encrypted before being saved to files or databases.
 
 <img width="590" height="526" alt="image" src="https://github.com/user-attachments/assets/781bc522-29f6-4061-af51-15fd2373d8a8" />
 
-  - Use **'Credential Manager'** to store the 'password'.  
-    - Feature: The 'password' is stored separately in **'Credential Manager'** and is not saved together with other 'operation parameters'.  
+  - Use **"Credential Manager"** to store the "password".
+    - Feature: The "password" is stored separately in **"Credential Manager"** and is not saved together with other "operation parameters".
     - Usage condition: Assumes that the local logged-in user's system environment is secure.  
-  - Use **'Encryption Key'** to encrypt the 'password'.  
-    - Feature: The 'password' is stored together with other 'operation parameters' after encryption.  
+  - Use **"Encryption Key"** to encrypt the "password".
+    - Feature: The "password" is stored together with other "operation parameters" after encryption.  
     - Usage conditions:  
       - No specific usage conditions.  
-        - Must set the **'Encryption Key'**.  
+        - Must set the **"Encryption Key"**.
       - Assumes that the local logged-in user's system environment is secure.  
-        - If the **'Encryption Key'** is set to empty, the program will automatically generate a random **'Encryption Key'** to encrypt the 'password'.  
+        - If the **"Encryption Key"** is set to empty, the program will automatically generate a random **"Encryption Key"** to encrypt the "password". 
 
-## Security of sharing 'operation parameters'
+## Security of sharing "operation parameters"
 
-The security level of 'operation parameters' is 'medium'.
+The security level of "operation parameters" is "medium".
 
 Sharing is decided by the user. For detailed operations, see: [Sharing 'operation parameters'](#sharing-operation-parameters)
 
-- Sharing via file: Users need to ensure that their file-sharing method is secure (or can accept a 'medium' data leakage risk) to use it.  
-- Sharing via network database: Because the security of accessing databases over the network is relatively weak, users need to ensure that their usage environment is secure (or can accept a 'medium' data leakage risk) to use it.
+- Sharing via file: Users need to ensure that their file-sharing method is secure (or can accept a "medium" data leakage risk) to use it.  
+- Sharing via network database: Because the security of accessing databases over the network is relatively weak, users need to ensure that their usage environment is secure (or can accept a "medium" data leakage risk) to use it.
