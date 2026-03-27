@@ -120,12 +120,12 @@ Passwords are encrypted before being saved to files or databases.
 
 - Operation: Open **Settings → Plugins**  
 
-  <img width="590" height="526" alt="image" src="https://github.com/user-attachments/assets/781bc522-29f6-4061-af51-15fd2373d8a8" />
+  <img width="600" height="510" alt="image" src="https://github.com/user-attachments/assets/95689d9a-8b1c-4191-bcd4-af5eb3fc8964" />
 
-  - Use **"Credential Manager"** to store the "password".
+  - Save the password to the system's **"credential manager"**
     - Feature: The "password" is stored separately in **"Credential Manager"** and is not saved together with other "operation parameters".
     - Usage condition: Assumes that the local logged-in user's system environment is secure.  
-  - Use **"Encryption Key"** to encrypt the "password".
+  - Save the encrypted password in the settings. Use **"Encryption Key"** to encrypt the "password".
     - Feature: The "password" is stored together with other "operation parameters" after encryption.  
     - Usage conditions:  
       - No specific usage conditions.  
