@@ -216,7 +216,7 @@ sudo firewall-cmd --reload
 
 - 操作：打开　"设置 → 插件" 
 
-  <img width="600" height="513" alt="image" src="https://github.com/user-attachments/assets/ba8da6e2-0866-499e-9176-8d6470dbfe1b" />
+  <img width="600" height="513" alt="image" src="https://github.com/user-attachments/assets/76ba9beb-a5dc-4eaf-ab48-dcc32ef5d91b" />
 
   - 使用 **“系统凭据管理器”** 存储“密码”。
     - 特点：“密码”单独存储在 **“系统凭据管理器”** ，不与其它“操作参数”一起保存。
