@@ -91,17 +91,17 @@ You can use this to easily switch to the desired operation.
 
 - Operation: Open "Settings → Database" and then "Save operation to:"
 
-<img width="600" height="513" alt="image" src="https://github.com/user-attachments/assets/dae16a04-9cec-4bcb-8911-11f471ba6535" />
+<img width="600" height="504" alt="image" src="https://github.com/user-attachments/assets/afa47fe0-c3c9-40d3-9c7c-190340e09ab9" />
 
   - Sharing via files
     - 'Operation parameters' are saved as files with the extension ".rrc" in "My Documents/Rabbit/RabbitRemoteControl/share/". Users can share the ".rrc" files to share 'operation parameters'.
 
-<img width="502" height="467" alt="image" src="https://github.com/user-attachments/assets/32cb5579-baa3-43f7-b179-48003fdf8054" />
+<img width="502" height="467" alt="image" src="https://github.com/user-attachments/assets/9429b13d-2213-4607-8582-e9a92b1276fd" />
 
   - Sharing via database
     - Users only need to use the same database to share 'operation parameters'.
 
-<img width="600" height="521" alt="image" src="https://github.com/user-attachments/assets/ba3203e5-5f1f-4274-b42e-40df08da1174" />
+<img width="590" height="526" alt="image" src="https://github.com/user-attachments/assets/f329d948-611f-464a-8803-a060116ec0b1" />
 
 - [Security](#security-of-shared-operation-parameters)
 
@@ -119,7 +119,7 @@ Passwords are encrypted before being saved to files or databases.
 
 - Operation: Open **Settings → Plugins**  
 
-<img width="600" height="513" alt="image" src="https://github.com/user-attachments/assets/ba8da6e2-0866-499e-9176-8d6470dbfe1b" />
+<img width="590" height="526" alt="image" src="https://github.com/user-attachments/assets/781bc522-29f6-4061-af51-15fd2373d8a8" />
 
   - Use **'Credential Manager'** to store the 'password'.  
     - Feature: The 'password' is stored separately in **'Credential Manager'** and is not saved together with other 'operation parameters'.  
