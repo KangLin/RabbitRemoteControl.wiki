@@ -130,7 +130,7 @@ Passwords are encrypted before being saved to files or databases.
       - No specific usage conditions.  
         - Must set the **"Encryption Key"**.
       - Assumes that the local logged-in user's system environment is secure.  
-        - If the **"Encryption Key"** is set to empty, the program will automatically generate a random **"Encryption Key"** to encrypt the "password". 
+        - **"Encryption Key"** is set to empty, the program will automatically generate a random **"Encryption Key"** to encrypt the "password". 
 
 ## Security of sharing "operation parameters"
 
