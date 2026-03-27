@@ -187,6 +187,7 @@ sudo firewall-cmd --reload
 
 - 操作：打开　"设置 → 数据库" 中的　“保存操作到：”
 
+<img width="600" height="513" alt="image" src="https://github.com/user-attachments/assets/dae16a04-9cec-4bcb-8911-11f471ba6535" />
 
   - 通过文件共享
     - “操作参数”保存在“我的文档/Rabbit/RabbitRemoteControl/share/” 中扩展名为“.rrc"的文件中。用户可以共享“.rrc”文件来共享“操作参数”。
@@ -208,8 +209,7 @@ sudo firewall-cmd --reload
 密码会被加密后保存到文件或者数据库中。
 
 - 操作：打开　"设置 → 插件" 
-<img width="549" height="211" alt="image" src="https://github.com/user-attachments/assets/ff4a4109-8b87-4c9f-8cb6-487030606fed" />
-
+<img width="600" height="513" alt="image" src="https://github.com/user-attachments/assets/ba8da6e2-0866-499e-9176-8d6470dbfe1b" />
   - 使用 **“系统凭据管理器”** 存储“密码”。
     - 特点：“密码”单独存储在 **“系统凭据管理器”** ，不与其它“操作参数”一起保存。
     - 使用条件：假设本地登录用户系统环境是安全的。
