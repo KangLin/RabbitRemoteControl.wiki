@@ -80,3 +80,63 @@ You can use this to easily switch to the desired operation.
 - Using the Dock
 
   <img width="1366" height="768" alt="active-dock" src="https://github.com/user-attachments/assets/98a76e14-9f3b-4e3c-b0c3-57ba5af5a123" />
+
+## Sharing 'Operation Parameters'
+
+- The purpose of sharing 'operation parameters' is:
+  - Team collaboration. The team can access the same target using the same 'operation parameters'.
+  - Accessing the same target using the same 'operation parameters' on different *devices*.
+  - Accessing the same target using the same 'operation parameters' in different *geographical locations*.
+  - Accessing the same target using the same 'operation parameters' across different *networks*.
+
+- Operation: Open "Settings → Database" and then "Save operation to:"
+
+<img width="600" height="513" alt="image" src="https://github.com/user-attachments/assets/dae16a04-9cec-4bcb-8911-11f471ba6535" />
+
+  - Sharing via files
+    - 'Operation parameters' are saved as files with the extension ".rrc" in "My Documents/Rabbit/RabbitRemoteControl/share/". Users can share the ".rrc" files to share 'operation parameters'.
+
+<img width="502" height="467" alt="image" src="https://github.com/user-attachments/assets/32cb5579-baa3-43f7-b179-48003fdf8054" />
+
+  - Sharing via database
+    - Users only need to use the same database to share 'operation parameters'.
+
+<img width="600" height="521" alt="image" src="https://github.com/user-attachments/assets/ba3203e5-5f1f-4274-b42e-40df08da1174" />
+
+- [Security](#security-of-shared-operation-parameters)
+
+## Security
+
+- Security levels:
+  - High
+  - Medium
+  - Low
+
+### Password Security
+The security level of passwords is 'High'.
+
+Passwords are encrypted before being saved to files or databases.
+
+- Operation: Open **Settings → Plugins**  
+
+<img width="600" height="513" alt="image" src="https://github.com/user-attachments/assets/ba8da6e2-0866-499e-9176-8d6470dbfe1b" />
+
+  - Use **'Credential Manager'** to store the 'password'.  
+    - Feature: The 'password' is stored separately in **'Credential Manager'** and is not saved together with other 'operation parameters'.  
+    - Usage condition: Assumes that the local logged-in user's system environment is secure.  
+  - Use **'Encryption Key'** to encrypt the 'password'.  
+    - Feature: The 'password' is stored together with other 'operation parameters' after encryption.  
+    - Usage conditions:  
+      - No specific usage conditions.  
+        - Must set the **'Encryption Key'**.  
+      - Assumes that the local logged-in user's system environment is secure.  
+        - If the **'Encryption Key'** is set to empty, the program will automatically generate a random **'Encryption Key'** to encrypt the 'password'.  
+
+## Security of sharing 'operation parameters'
+
+The security level of 'operation parameters' is 'medium'.
+
+Sharing is decided by the user. For detailed operations, see: [Sharing 'operation parameters'](#sharing-operation-parameters)
+
+- Sharing via file: Users need to ensure that their file-sharing method is secure (or can accept a 'medium' data leakage risk) to use it.  
+- Sharing via network database: Because the security of accessing databases over the network is relatively weak, users need to ensure that their usage environment is secure (or can accept a 'medium' data leakage risk) to use it.
