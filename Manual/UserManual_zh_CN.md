@@ -197,6 +197,8 @@ sudo firewall-cmd --reload
   - 通过数据库共享
     - 用户只需要使用相同的数据库便可以共享“操作参数”。
 
+<img width="600" height="521" alt="image" src="https://github.com/user-attachments/assets/ba3203e5-5f1f-4274-b42e-40df08da1174" />
+
 - [安全](#共享操作参数的安全)
 
 ## 安全
