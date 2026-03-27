@@ -1,9 +1,6 @@
 # 用户手册
 
-
 https://github.com/user-attachments/assets/9ebdc7e6-ed7a-4813-afcf-7a04cd6f889b
-
-
 
 ## 开始新的操作
 
@@ -37,7 +34,6 @@ https://github.com/user-attachments/assets/9ebdc7e6-ed7a-4813-afcf-7a04cd6f889b
 - 使用停泊栏
 
   <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/e0816bd6-3ce9-4f93-bb12-83ed5b11794e" />
-
 
 ## 当前操作的“菜单”
 
@@ -81,6 +77,12 @@ https://github.com/user-attachments/assets/9ebdc7e6-ed7a-4813-afcf-7a04cd6f889b
 
   <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/82cca14a-ed45-4f63-8b26-a3b8a91821db" />
 
+## 语言
+
+程序会根据系统配置自动设置相应的语言。如果没有其相应的翻译，则使用英语。
+用户可以使用环境变量 `LANG` 来改变语言设置。例如：
+- linux: `export LANG=zh_CN`
+- windows: `set LANG=zh_CN`
 
 ## 配置数据库
 
