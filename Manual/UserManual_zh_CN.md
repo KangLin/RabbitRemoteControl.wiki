@@ -191,6 +191,9 @@ sudo firewall-cmd --reload
 
   - 通过文件共享
     - “操作参数”保存在“我的文档/Rabbit/RabbitRemoteControl/share/” 中扩展名为“.rrc"的文件中。用户可以共享“.rrc”文件来共享“操作参数”。
+
+<img width="502" height="467" alt="image" src="https://github.com/user-attachments/assets/32cb5579-baa3-43f7-b179-48003fdf8054" />
+
   - 通过数据库共享
     - 用户只需要使用相同的数据库便可以共享“操作参数”。
 
