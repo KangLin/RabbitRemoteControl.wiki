@@ -103,7 +103,7 @@ You can use this to easily switch to the desired operation.
 
 <img width="590" height="526" alt="image" src="https://github.com/user-attachments/assets/f329d948-611f-464a-8803-a060116ec0b1" />
 
-- [Security](#security-of-shared-operation-parameters)
+- [Security](#security-of-sharing-operation-parameters)
 
 ## Security
 
