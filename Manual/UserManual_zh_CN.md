@@ -187,17 +187,18 @@ sudo firewall-cmd --reload
 
 - 操作：打开　"设置 → 数据库" 中的　“保存操作到：”
 
-<img width="600" height="513" alt="image" src="https://github.com/user-attachments/assets/dae16a04-9cec-4bcb-8911-11f471ba6535" />
+  <img width="600" height="513" alt="image" src="https://github.com/user-attachments/assets/dae16a04-9cec-4bcb-8911-11f471ba6535" />
 
   - 通过文件共享
     - “操作参数”保存在“我的文档/Rabbit/RabbitRemoteControl/share/” 中扩展名为“.rrc"的文件中。用户可以共享“.rrc”文件来共享“操作参数”。
     - 打开“.rrc”文件，“菜单 → 操作 → 打开玉兔远程控制文件”
-<img width="502" height="467" alt="image" src="https://github.com/user-attachments/assets/32cb5579-baa3-43f7-b179-48003fdf8054" />
+
+      <img width="502" height="467" alt="image" src="https://github.com/user-attachments/assets/32cb5579-baa3-43f7-b179-48003fdf8054" />
 
   - 通过数据库共享
     - 用户只需要使用相同的数据库便可以共享“操作参数”。
 
-<img width="600" height="513" alt="image" src="https://github.com/user-attachments/assets/f1bb505a-3b2f-4e16-b835-ad48c75797a7" />
+      <img width="600" height="513" alt="image" src="https://github.com/user-attachments/assets/f1bb505a-3b2f-4e16-b835-ad48c75797a7" />
 
 - [安全](#共享操作参数的安全)
 
@@ -215,7 +216,7 @@ sudo firewall-cmd --reload
 
 - 操作：打开　"设置 → 插件" 
 
-<img width="600" height="513" alt="image" src="https://github.com/user-attachments/assets/ba8da6e2-0866-499e-9176-8d6470dbfe1b" />
+  <img width="600" height="513" alt="image" src="https://github.com/user-attachments/assets/ba8da6e2-0866-499e-9176-8d6470dbfe1b" />
 
   - 使用 **“系统凭据管理器”** 存储“密码”。
     - 特点：“密码”单独存储在 **“系统凭据管理器”** ，不与其它“操作参数”一起保存。
