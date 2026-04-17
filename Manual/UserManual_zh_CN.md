@@ -92,7 +92,7 @@ https://github.com/user-attachments/assets/9ebdc7e6-ed7a-4813-afcf-7a04cd6f889b
 
 - 检查 MySQL 用户权限
 
-登录MySQL服务器（在服务器上执行。默认密码为空）：
+登录MySQL服务器（在服务器上执行。需要　root 权限。默认用户名为`root`;密码为空）：
 
 ```
 $ sudo mysql -uroot -p
